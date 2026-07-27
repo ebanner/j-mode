@@ -1,2 +1,1 @@
-# bqn-mode
 # j-mode
